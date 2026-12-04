@@ -14,9 +14,9 @@ const professionalExperiences = [
     ],
   },
   {
-    title: "Systems Engineering & Security Specialist",
+    title: "Systems Engineering & Security Audit",
     company: "Timeless Technologies plc",
-    location: "Mekelle, Tigray, Ethiopia (July 2023 – September 2025); Addis Ababa, Ethiopia (October 2025 – February 2026)",
+    location: "Mekelle, Tigray, Ethiopia",
     period: "July 2023 – February 2026",
     description:
       "Led infrastructure analysis and systems optimisation projects, ensuring platform integrity and reliability through automated monitoring and hardened security frameworks.",
@@ -106,7 +106,7 @@ const labProjects = [
   {
     title: "Virtualization & Infrastructure Lab",
     company: "Self-Hosted Home Lab Project",
-    location: "Mekelle, Tigray, Ethiopia (August 2024 – September 2025); Addis Ababa, Ethiopia (October 2025 – Present)",
+    location: "Addis Ababa, Ethiopia",
     period: "August 2024 – present",
     description:
       "Built a 3-node K3s cluster and self-hosted Gitea on a standalone Proxmox VE host to develop hands-on virtualization, containerization, and software-defined networking experience.",
@@ -120,8 +120,8 @@ const labProjects = [
   {
     title: "Systems & Security Modelling Researcher",
     company: "Home Lab Project",
-    location: "Mekelle, Tigray, Ethiopia (May 2024 – September 2025); Addis Ababa, Ethiopia (October 2025 – Present)",
-    period: "May 2024 – Present",
+    location: "Mekelle, Tigray, Ethiopia",
+    period: "May 2024 – September 2025",
     description:
       "Built a self-hosted research environment to simulate and harden network architectures, automating traffic analysis and threat detection workflows.",
     highlights: [
