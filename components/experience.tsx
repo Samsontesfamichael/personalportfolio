@@ -32,7 +32,7 @@ const professionalExperiences = [
     title: "Cloud Infrastructure Consultant (Freelance)",
     company: "Hostinger Cloud Hosting",
     location: "Remote / Freelance",
-    period: "2023 – February 2026",
+    period: "May 2023 – February 2026",
     description:
       "Administered Linux-based cloud hosting environments for business clients, automating deployment workflows and hardening production server configurations on an occasional side-engagement basis.",
     highlights: [
@@ -46,7 +46,7 @@ const professionalExperiences = [
   {
     title: "Data Systems Security Engineer (Voluntary)",
     company: "Tesfay Mehari",
-    location: "Mekelle, Tigray, Ethiopia (June 2025 – September 2025); Addis Ababa, Ethiopia (October 2025 – December 2025)",
+    location: "Mekelle, Tigray, Ethiopia",
     period: "June 2025 – December 2025",
     description:
       "Optimised large-scale database architectures and data processing workflows, focusing on high-availability integrity and computational efficiency.",
