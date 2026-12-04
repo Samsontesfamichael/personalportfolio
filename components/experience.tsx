@@ -16,7 +16,7 @@ const professionalExperiences = [
   {
     title: "Systems Engineering & Security Specialist",
     company: "Timeless Technologies plc",
-    location: "Mekelle, Tigray, Ethiopia",
+    location: "Mekelle, Tigray, Ethiopia (July 2023 – September 2025); Addis Ababa, Ethiopia (October 2025 – February 2026)",
     period: "July 2023 – February 2026",
     description:
       "Led infrastructure analysis and systems optimisation projects, ensuring platform integrity and reliability through automated monitoring and hardened security frameworks.",
@@ -46,7 +46,7 @@ const professionalExperiences = [
   {
     title: "Data Systems Security Engineer (Voluntary)",
     company: "Tesfay Mehari",
-    location: "Mekelle, Tigray, Ethiopia",
+    location: "Mekelle, Tigray, Ethiopia (June 2025 – September 2025); Addis Ababa, Ethiopia (October 2025 – December 2025)",
     period: "June 2025 – December 2025",
     description:
       "Optimised large-scale database architectures and data processing workflows, focusing on high-availability integrity and computational efficiency.",
@@ -106,7 +106,7 @@ const labProjects = [
   {
     title: "Virtualization & Infrastructure Lab",
     company: "Self-Hosted Home Lab Project",
-    location: "Addis Ababa, Ethiopia",
+    location: "Mekelle, Tigray, Ethiopia (August 2024 – September 2025); Addis Ababa, Ethiopia (October 2025 – Present)",
     period: "August 2024 – present",
     description:
       "Built a 3-node K3s cluster and self-hosted Gitea on a standalone Proxmox VE host to develop hands-on virtualization, containerization, and software-defined networking experience.",
@@ -120,7 +120,7 @@ const labProjects = [
   {
     title: "Systems & Security Modelling Researcher",
     company: "Home Lab Project",
-    location: "Mekelle, Tigray, Ethiopia",
+    location: "Mekelle, Tigray, Ethiopia (May 2024 – September 2025); Addis Ababa, Ethiopia (October 2025 – Present)",
     period: "May 2024 – Present",
     description:
       "Built a self-hosted research environment to simulate and harden network architectures, automating traffic analysis and threat detection workflows.",
